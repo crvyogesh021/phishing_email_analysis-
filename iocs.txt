@@ -1,0 +1,51 @@
+PayPal Phishing Email 
+Analysis Date : 2026-12-6-9
+
+All indicators are defanged. Do not click or resolve them.
+
+IOCs
+
+1. Sender domain:
+   `vetscommunityconnections[.]org`(malicious - 8/94 VT)
+
+2. Sender email (From):
+   `security@vetscommunityconnections[.]org`
+
+3. Sending IP:
+   `143.14.107[.]169`(malicious - 9/94 VT)
+
+4. HELO/Received hostname: 
+   `vetscommunityconnections[.]org`
+
+5. Message-ID: 
+   `<1234567890@vetscommunityconnections[.]org>`
+
+6. Display name (spoofed brand): 
+   `PayPal Security`
+
+7. Subject: 
+   `Urgent: Your PayPal Account Has Been Limited`
+
+8. SPF:
+   fail (143.14.107[.]169 is not a permitted sender)
+
+9. DMARC: 
+   fail (p=REJECT, but disposition=NONE, mail was still delivered)
+
+10.HASHES:
+   N/A (no attachment)
+
+
+THREAT INTELLIGENCE SOURCES:
+
+VirusTotal: 9/94 vendors flag IP as malicious
+AbuseIPDB: 85% confidence score, bulletproof hosting
+MXToolbox: SPF/DMARC failures confirmed
+
+MITRE ATT&CK Mapping
+
+T1566 : Phishing (general)
+T1566.002 : Phishing: Spearphishing Link (suspected, body not reviewed)	
+T1656 : Masquerading / Impersonation
+
+
